@@ -1,0 +1,20 @@
+# Generated health reports
+reports/
+
+# Sensitive environment files
+.env
+.env.*
+
+# Log files
+*.log
+
+# Unused initial script
+/monitor.sh
+
+# Temporary files
+*.tmp
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
