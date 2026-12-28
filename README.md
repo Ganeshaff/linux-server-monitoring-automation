@@ -53,12 +53,13 @@ flowchart TD
 
 ## Monitoring Services
 
-| Service | Local Endpoint |
-|---|---|
-| Grafana | http://localhost:3000 |
-| Prometheus | http://localhost:9090 |
-| Node Exporter | http://localhost:9100 |
+| Service | Port | Purpose |
+|---|---|---|
+| Grafana | 3000 | Visualization and alerting |
+| Prometheus | 9090 | Metrics collection and storage |
+| Node Exporter | 9100 | Linux system metrics collection |
 
+All services are deployed locally using Docker Compose.
 ## Deployment
 
 Prerequisites:
@@ -85,10 +86,6 @@ Verify running containers:
 ```bash
 sudo docker compose ps
 ```
-
-Configure Prometheus as a Grafana data source using:
-
-http://127.0.0.1:9090
 
 Import the dashboard JSON from the grafana directory.
 
